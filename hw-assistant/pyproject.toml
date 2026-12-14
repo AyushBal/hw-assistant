@@ -1,0 +1,16 @@
+[project]
+name = "hwa"
+version = "1.0.0"
+description = "Local, read-only, tool-calling hardware Q&A assistant for Linux"
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.27"]
+
+[project.scripts]
+hwa = "hwa.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["hwa"]

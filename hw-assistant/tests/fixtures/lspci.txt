@@ -1,0 +1,4 @@
+00:02.0 "VGA compatible controller [0300]" "Intel Corporation [8086]" "TigerLake-LP GT2 [Iris Xe Graphics] [9a49]" -r01 "Lenovo [17aa]" "Device [22ee]"
+01:00.0 "3D controller [0302]" "NVIDIA Corporation [10de]" "GP108M [GeForce MX450] [1d12]" -ra1 "Lenovo [17aa]" "Device [22ee]"
+00:14.3 "Network controller [0280]" "Intel Corporation [8086]" "Wi-Fi 6 AX201 [a0f0]" -r30 "Intel Corporation [8086]" "Device [0074]"
+03:00.0 "Ethernet controller [0200]" "Realtek Semiconductor Co., Ltd. [10ec]" "RTL8111/8168/8411 PCI Express Gigabit Ethernet Controller [8168]" -r15

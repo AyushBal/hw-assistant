@@ -1,0 +1,20 @@
+Handle 0x0005, DMI type 16, 23 bytes
+Physical Memory Array
+	Maximum Capacity: 16 GB
+	Number Of Devices: 2
+
+Handle 0x0006, DMI type 17, 92 bytes
+Memory Device
+	Size: 8 GB
+	Form Factor: Row Of Chips
+	Locator: Controller0-ChannelA
+	Type: LPDDR4x
+	Speed: 4267 MT/s
+
+Handle 0x0007, DMI type 17, 92 bytes
+Memory Device
+	Size: 8 GB
+	Form Factor: Row Of Chips
+	Locator: Controller1-ChannelA
+	Type: LPDDR4x
+	Speed: 4267 MT/s

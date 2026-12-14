@@ -1,0 +1,20 @@
+Handle 0x0005, DMI type 16, 23 bytes
+Physical Memory Array
+	Maximum Capacity: 32 GB
+	Number Of Devices: 2
+
+Handle 0x0006, DMI type 17, 92 bytes
+Memory Device
+	Size: 16 GB
+	Form Factor: SODIMM
+	Locator: DIMM A
+	Type: DDR4
+	Speed: 3200 MT/s
+
+Handle 0x0007, DMI type 17, 92 bytes
+Memory Device
+	Size: 16 GB
+	Form Factor: SODIMM
+	Locator: DIMM B
+	Type: DDR4
+	Speed: 3200 MT/s
